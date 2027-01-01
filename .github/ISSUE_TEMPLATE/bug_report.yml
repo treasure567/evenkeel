@@ -1,0 +1,59 @@
+name: Bug report
+description: Something doesn't work the way it should.
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. For security problems, please use the private form on the Security tab instead.
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: What did you expect, and what happened instead?
+      placeholder: "I set the limit to 80%, but the Mac kept charging to 100%."
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Set the limit to 80%
+        2. Plug in the charger
+        3. ...
+  - type: input
+    id: mac
+    attributes:
+      label: Mac model
+      description: Apple menu › About This Mac.
+      placeholder: "MacBook Air 13-inch, M3, 2024"
+    validations:
+      required: true
+  - type: input
+    id: macos
+    attributes:
+      label: macOS version
+      placeholder: "macOS 26.6"
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Even Keel version
+      description: Shown at the bottom of Settings › General.
+      placeholder: "1.1.0"
+    validations:
+      required: true
+  - type: textarea
+    id: probe
+    attributes:
+      label: Output of --probe
+      description: 'Run `"/Applications/Even Keel.app/Contents/MacOS/evenkeel-helper" --probe` in Terminal and paste the output.'
+      render: text
+  - type: textarea
+    id: log
+    attributes:
+      label: Helper log
+      description: The lines from `/Library/Logs/EvenKeel/helper.log` around the time of the problem.
+      render: text

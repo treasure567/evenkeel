@@ -1,0 +1,21 @@
+name: Feature request
+description: An idea for something Even Keel could do.
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would you like to do?
+      description: Describe what you're trying to achieve, not only the feature you have in mind.
+      placeholder: "I'd like the Mac to charge to 100% automatically before calendar events marked as travel."
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: How might it work?
+      description: Optional. How you picture it in the app.
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: What do you do today instead?
